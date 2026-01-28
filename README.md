@@ -3,5 +3,5 @@ Aplicativo simples para ver a cotação atual do dolar
 
 ##Tecnologias
 - HTML
-- CSS;
+- CSS
 - Java Script
